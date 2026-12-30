@@ -9,7 +9,7 @@
 # ============================================================
 param(
     [string]$BuildDir = "build",
-    [string]$QtBin = "F:\IDE.2\Qt5.15.2\5.15.2\msvc2019_64\bin"
+    [string]$QtBin = "F:\Apps\Qt5.15.2\5.15.2\msvc2019_64\bin"
 )
 
 $ErrorActionPreference = "Stop"

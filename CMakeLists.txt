@@ -49,7 +49,7 @@ endif ()
 # Qt 前缀：命令行 -DCMAKE_PREFIX_PATH 优先；未指定时默认 Qt 5.15.2
 if (NOT CMAKE_PREFIX_PATH)
     set(CMAKE_PREFIX_PATH
-        "F:/IDE.2/Qt5.15.2/5.15.2/msvc2019_64"
+        "F:/Apps/Qt5.15.2/5.15.2/msvc2019_64"
     )
 endif ()
 

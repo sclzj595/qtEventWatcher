@@ -10,7 +10,7 @@ rem   产物内含全部 Qt 运行件（构建时 windeployqt 自动部署），
 rem ============================================================
 
 set "ROOT=%~dp0"
-set "QT_BIN=F:\IDE.2\Qt5.15.2\5.15.2\msvc2019_64\bin"
+set "QT_BIN=F:\Apps\Qt5.15.2\5.15.2\msvc2019_64\bin"
 set "PATH=%QT_BIN%;%PATH%"
 set "BIN=%ROOT%build\bin\Release"
 set "STAGE=%ROOT%build\package\QtEventWatcher-Scout"
