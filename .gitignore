@@ -30,6 +30,7 @@ diag_report_test.*
 .vscode/
 
 # Qt Creator / VS 临时
+build-verify/
 *.user
 *.autosave
 CMakeLists.txt.user*
